@@ -1,16 +1,17 @@
-## Hi there 👋
+# ¡Hola! Soy Gabriel Acuña 👋
 
-<!--
-**GabrielAcu/GabrielAcu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desarrollador web junior | Full stack**
 
-Here are some ideas to get you started:
+Estoy buscando una oportunidad junior para seguir creciendo y aportar en proyectos web. Me interesa crear tanto interfaces como aplicaciones con lógica de servidor y bases de datos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tecnologías
+HTML · CSS · JavaScript · React · PHP · Laravel · MySQL
+
+### Proyectos destacados
+- [Sistema de Gestión CFL 402](https://github.com/GabrielAcu/cfl_402) — sistema de gestión académica con PHP y MySQL.
+- [Portfolio](https://github.com/GabrielAcu/Portfolio) — portfolio interactivo con React y Vite.
+- [Planisferio Interactivo](https://github.com/GabrielAcu/proyecto-planisferio) — proyecto educativo interactivo.
+- [IÑAKIMAGE](https://github.com/GabrielAcu/i-akimage) — landing y catálogo interactivo.
+
+### Contacto
+[LinkedIn](https://www.linkedin.com/in/gabriel-acu%C3%B1a-566b14216/)
